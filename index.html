@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Insight Video Studio | Property films in Phuket</title>
+<meta name="description" content="Property films, aerials, vertical video and photography for developers in Phuket. Watch the showreel.">
+<meta name="theme-color" content="#0b100e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Insight Video Studio | Property films in Phuket">
+<meta property="og:description" content="Property films, aerials, vertical video and photography for developers.">
+<meta property="og:url" content="https://denthetruth-sketch.github.io/insight-video-studio/">
+<meta property="og:image" content="https://denthetruth-sketch.github.io/insight-video-studio/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#top">Insight Video Studio</a>
+  <nav aria-label="Main">
+    <a href="#showreel">Showreel</a>
+    <a href="#vertical">Vertical</a>
+    <a href="#stills">Stills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <video id="hero" muted loop playsinline aria-hidden="true" tabindex="-1"></video>
+  <div class="hero-text">
+    <h1>Your development, on&nbsp;film</h1>
+    <p>We film villas, condominiums and sales teams across Phuket, from the air and on the ground.</p>
+    <div class="actions">
+      <a class="btn" href="#showreel" id="watch">Watch the showreel</a>
+      <a class="btn ghost" data-wa>Message on WhatsApp</a>
+    </div>
+  </div>
+  <button class="motion" id="motion" type="button">Pause background</button>
+</section>
+
+<section id="showreel" class="reel">
+  <div class="player">
+    <video id="reel" playsinline preload="none" poster="img/reel-poster.webp"></video>
+    <button id="play" type="button" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Play showreel, 1:46</span></button>
+  </div>
+  <div class="strip" id="strip" role="group" aria-label="Showreel chapters">
+    <button type="button" data-t="0" data-e="37.6" style="--w:37.6"><img src="img/ch-1.webp" alt="" width="640" height="360"><span>Pool villa</span><i></i></button>
+    <button type="button" data-t="37.65" data-e="69.6" style="--w:32"><img src="img/ch-2.webp" alt="" width="640" height="360"><span>Garden villa</span><i></i></button>
+    <button type="button" data-t="69.65" data-e="106.2" style="--w:36.6"><img src="img/ch-3.webp" alt="" width="640" height="360"><span>Hillside estate</span><i></i></button>
+  </div>
+</section>
+
+<section id="vertical" class="vertical wrap">
+  <div>
+    <h2>Cut for the phone too</h2>
+    <p>Buyers also meet your project in their feed. We film vertical versions of the same property for Reels, Stories and paid ads.</p>
+  </div>
+  <button type="button" class="phone" aria-label="Vertical reel one, turn sound on"><video muted loop playsinline preload="none" poster="img/reel-1.webp" data-src="media/reel-1.mp4"></video><span>Play sound</span></button>
+  <button type="button" class="phone" aria-label="Vertical reel two, turn sound on"><video muted loop playsinline preload="none" poster="img/reel-2.webp" data-src="media/reel-2.mp4"></video><span>Play sound</span></button>
+</section>
+
+<section id="stills" class="stills">
+  <div class="wrap"><h2>Stills for listings and brochures</h2></div>
+  <div id="gallery"></div>
+</section>
+
+<section class="wrap offer">
+  <h2>What we make for developers</h2>
+  <dl>
+    <div><dt>Project film</dt><dd>The main video for your website, sales gallery and presentations.</dd></div>
+    <div><dt>Aerials</dt><dd>Drone footage of the plot, the buildings and the area around them.</dd></div>
+    <div><dt>Vertical video</dt><dd>Short edits for Reels, Stories and ads.</dd></div>
+    <div><dt>Photography</dt><dd>Exteriors, interiors and details for listings and print.</dd></div>
+    <div><dt>Sales team on camera</dt><dd>Walkthroughs, interviews and portraits in your show unit or our studio.</dd></div>
+  </dl>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Tell us about your project</h2>
+    <p>Send the location, the stage it is at and when you need the film. We will come back with a shoot plan and a quote.</p>
+    <div class="actions">
+      <a class="btn" data-wa>Message on WhatsApp</a>
+      <a class="btn ghost" href="mailto:hello@insightplaces.com?subject=Property%20video%20production">hello@insightplaces.com</a>
+    </div>
+    <footer>
+      <span class="logo">Insight Video Studio</span>
+      <address>5, 60-63 Soi Had Surin 8, Choeng Thale, Phuket</address>
+      <a href="tel:+66800528872">+66 800 528 872</a>
+      <a href="https://t.me/insightplaces">Telegram</a>
+      <a href="https://instagram.com/insightplaces">Instagram</a>
+      <a href="https://insightplaces.com/videostudio">Studio website</a>
+    </footer>
+  </div>
+</section>
+</main>
+
+<dialog id="box" aria-label="Photo viewer">
+  <img id="big" alt="">
+  <button type="button" class="x" aria-label="Close">Close</button>
+  <button type="button" class="prev" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button type="button" class="next" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+</dialog>
+<script src="main.js"></script>
+</body>
+</html>
